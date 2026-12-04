@@ -3,7 +3,7 @@
 Software for companies from Barbastro, Spain, since 2000: we implement and extend **Odoo**, build business
 applications, and work on **AI agents** that develop, test and run software.
 
-*Software para empresas desde Barbastro (Huesca) desde el año 2000: implantamos y ampliamos Odoo, desarrollamos aplicaciones de gestión
+*Software para empresas en Barbastro (Huesca) desde el año 2000: implantamos y ampliamos Odoo, desarrollamos aplicaciones de gestión
 y trabajamos con agentes de IA que desarrollan, prueban y ejecutan software.*
 
 ## What we do
