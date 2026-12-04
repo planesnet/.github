@@ -19,5 +19,6 @@ Our open-source projects will be listed here.
 ## Contact
 
 - Web: [www.planesnet.com](https://www.planesnet.com)
+- LinkedIn: [linkedin.com/company/planesnet](https://www.linkedin.com/company/planesnet/)
 - E-mail: [info@planesnet.com](mailto:info@planesnet.com)
 - Phone: +34 974 315 411
